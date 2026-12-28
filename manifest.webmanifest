@@ -1,0 +1,20 @@
+{
+  "name": "روليت روسي · КАМЕРА 06",
+  "short_name": "روليت روسي",
+  "description": "محاكاة بصرية لمسدس دوّار بست غرف — اضغط الزناد، أول غرفة فارغة دائماً.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#090b0d",
+  "theme_color": "#090b0d",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
